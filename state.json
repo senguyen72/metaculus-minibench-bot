@@ -1,0 +1,22 @@
+{
+ "submitted": {
+  "47090": {
+   "at": "2026-11-30T18:06:05Z",
+   "post_id": 46832,
+   "source": "research",
+   "type": "numeric"
+  },
+  "47091": {
+   "at": "2026-11-30T18:06:04Z",
+   "post_id": 46833,
+   "source": "research",
+   "type": "numeric"
+  },
+  "47092": {
+   "at": "2026-11-30T18:06:03Z",
+   "post_id": 46834,
+   "source": "research",
+   "type": "discrete"
+  }
+ }
+}
