@@ -77,6 +77,30 @@
    "post_id": 46844,
    "source": "fallback-midpoint-wide",
    "type": "discrete"
+  },
+  "47103": {
+   "at": "2026-11-30T21:53:42Z",
+   "post_id": 46845,
+   "source": "research",
+   "type": "numeric"
+  },
+  "47104": {
+   "at": "2026-11-30T21:53:41Z",
+   "post_id": 46846,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
+  },
+  "47105": {
+   "at": "2026-11-30T21:53:40Z",
+   "post_id": 46847,
+   "source": "research",
+   "type": "discrete"
+  },
+  "47106": {
+   "at": "2026-11-30T21:53:38Z",
+   "post_id": 46848,
+   "source": "research",
+   "type": "numeric"
   }
  }
 }
