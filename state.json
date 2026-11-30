@@ -17,6 +17,66 @@
    "post_id": 46834,
    "source": "research",
    "type": "discrete"
+  },
+  "47093": {
+   "at": "2026-11-30T20:03:31Z",
+   "post_id": 46835,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47094": {
+   "at": "2026-11-30T20:03:13Z",
+   "post_id": 46836,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47095": {
+   "at": "2026-11-30T20:03:12Z",
+   "post_id": 46837,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47096": {
+   "at": "2026-11-30T20:03:11Z",
+   "post_id": 46838,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
+  },
+  "47097": {
+   "at": "2026-11-30T20:02:53Z",
+   "post_id": 46839,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47098": {
+   "at": "2026-11-30T20:02:52Z",
+   "post_id": 46840,
+   "source": "research",
+   "type": "binary"
+  },
+  "47099": {
+   "at": "2026-11-30T20:02:51Z",
+   "post_id": 46841,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47100": {
+   "at": "2026-11-30T20:02:50Z",
+   "post_id": 46842,
+   "source": "research",
+   "type": "binary"
+  },
+  "47101": {
+   "at": "2026-11-30T20:02:48Z",
+   "post_id": 46843,
+   "source": "research",
+   "type": "binary"
+  },
+  "47102": {
+   "at": "2026-11-30T20:02:47Z",
+   "post_id": 46844,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
   }
  }
 }
