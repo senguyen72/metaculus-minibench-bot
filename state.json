@@ -101,6 +101,12 @@
    "post_id": 46848,
    "source": "research",
    "type": "numeric"
+  },
+  "47107": {
+   "at": "2026-11-30T23:06:36Z",
+   "post_id": 46849,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
   }
  }
 }
