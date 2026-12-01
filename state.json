@@ -323,6 +323,18 @@
    "post_id": 46897,
    "source": "fallback-0.5",
    "type": "binary"
+  },
+  "47156": {
+   "at": "2026-12-01T23:40:32Z",
+   "post_id": 46898,
+   "source": "fallback-uniform",
+   "type": "multiple_choice"
+  },
+  "47157": {
+   "at": "2026-12-01T23:40:31Z",
+   "post_id": 46899,
+   "source": "fallback-0.5",
+   "type": "binary"
   }
  }
 }
