@@ -317,6 +317,12 @@
    "post_id": 46896,
    "source": "fallback-midpoint-wide",
    "type": "numeric"
+  },
+  "47155": {
+   "at": "2026-12-01T21:53:18Z",
+   "post_id": 46897,
+   "source": "fallback-0.5",
+   "type": "binary"
   }
  }
 }
