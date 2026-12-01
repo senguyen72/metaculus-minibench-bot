@@ -257,6 +257,24 @@
    "post_id": 46886,
    "source": "research",
    "type": "discrete"
+  },
+  "47145": {
+   "at": "2026-12-01T15:03:57Z",
+   "post_id": 46887,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
+  },
+  "47146": {
+   "at": "2026-12-01T15:03:56Z",
+   "post_id": 46888,
+   "source": "research",
+   "type": "binary"
+  },
+  "47147": {
+   "at": "2026-12-01T15:03:55Z",
+   "post_id": 46889,
+   "source": "research",
+   "type": "binary"
   }
  }
 }
