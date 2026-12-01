@@ -275,6 +275,48 @@
    "post_id": 46889,
    "source": "research",
    "type": "binary"
+  },
+  "47148": {
+   "at": "2026-12-01T17:53:09Z",
+   "post_id": 46890,
+   "source": "research",
+   "type": "binary"
+  },
+  "47149": {
+   "at": "2026-12-01T17:53:08Z",
+   "post_id": 46891,
+   "source": "research",
+   "type": "binary"
+  },
+  "47150": {
+   "at": "2026-12-01T17:53:06Z",
+   "post_id": 46892,
+   "source": "research",
+   "type": "numeric"
+  },
+  "47151": {
+   "at": "2026-12-01T17:53:05Z",
+   "post_id": 46893,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47152": {
+   "at": "2026-12-01T17:52:48Z",
+   "post_id": 46894,
+   "source": "research",
+   "type": "binary"
+  },
+  "47153": {
+   "at": "2026-12-01T17:52:47Z",
+   "post_id": 46895,
+   "source": "research",
+   "type": "binary"
+  },
+  "47154": {
+   "at": "2026-12-01T17:52:46Z",
+   "post_id": 46896,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
   }
  }
 }
