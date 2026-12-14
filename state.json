@@ -347,6 +347,24 @@
    "post_id": 46902,
    "source": "research",
    "type": "binary"
+  },
+  "47319": {
+   "at": "2026-12-14T03:34:48Z",
+   "post_id": 47068,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
+  },
+  "47320": {
+   "at": "2026-12-14T03:34:30Z",
+   "post_id": 47069,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47321": {
+   "at": "2026-12-14T03:34:29Z",
+   "post_id": 47070,
+   "source": "research",
+   "type": "discrete"
   }
  }
 }
