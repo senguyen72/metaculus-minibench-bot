@@ -473,6 +473,18 @@
    "post_id": 47088,
    "source": "fallback-0.5",
    "type": "binary"
+  },
+  "47340": {
+   "at": "2026-12-14T14:54:11Z",
+   "post_id": 47089,
+   "source": "fallback-uniform",
+   "type": "multiple_choice"
+  },
+  "47341": {
+   "at": "2026-12-14T14:54:10Z",
+   "post_id": 47090,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
   }
  }
 }
