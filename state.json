@@ -491,6 +491,30 @@
    "post_id": 47091,
    "source": "fallback-midpoint-wide",
    "type": "numeric"
+  },
+  "47343": {
+   "at": "2026-12-14T20:17:09Z",
+   "post_id": 47092,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47344": {
+   "at": "2026-12-14T20:17:08Z",
+   "post_id": 47093,
+   "source": "research",
+   "type": "binary"
+  },
+  "47345": {
+   "at": "2026-12-14T20:17:05Z",
+   "post_id": 47094,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47346": {
+   "at": "2026-12-14T20:16:46Z",
+   "post_id": 47095,
+   "source": "research",
+   "type": "binary"
   }
  }
 }
