@@ -515,6 +515,12 @@
    "post_id": 47095,
    "source": "research",
    "type": "binary"
+  },
+  "47347": {
+   "at": "2026-12-14T21:58:50Z",
+   "post_id": 47096,
+   "source": "research",
+   "type": "discrete"
   }
  }
 }
