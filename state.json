@@ -485,6 +485,12 @@
    "post_id": 47090,
    "source": "fallback-midpoint-wide",
    "type": "numeric"
+  },
+  "47342": {
+   "at": "2026-12-14T18:16:00Z",
+   "post_id": 47091,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
   }
  }
 }
