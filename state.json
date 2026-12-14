@@ -365,6 +365,48 @@
    "post_id": 47070,
    "source": "research",
    "type": "discrete"
+  },
+  "47322": {
+   "at": "2026-12-14T05:45:14Z",
+   "post_id": 47071,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47323": {
+   "at": "2026-12-14T05:45:13Z",
+   "post_id": 47072,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47324": {
+   "at": "2026-12-14T05:45:11Z",
+   "post_id": 47073,
+   "source": "research",
+   "type": "discrete"
+  },
+  "47325": {
+   "at": "2026-12-14T05:45:10Z",
+   "post_id": 47074,
+   "source": "research",
+   "type": "multiple_choice"
+  },
+  "47326": {
+   "at": "2026-12-14T05:45:07Z",
+   "post_id": 47075,
+   "source": "fallback-uniform",
+   "type": "multiple_choice"
+  },
+  "47327": {
+   "at": "2026-12-14T05:45:06Z",
+   "post_id": 47076,
+   "source": "fallback-midpoint-wide",
+   "type": "numeric"
+  },
+  "47328": {
+   "at": "2026-12-14T05:45:05Z",
+   "post_id": 47077,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
   }
  }
 }
