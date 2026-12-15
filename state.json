@@ -641,6 +641,12 @@
    "post_id": 47117,
    "source": "research",
    "type": "numeric"
+  },
+  "47369": {
+   "at": "2026-12-15T15:35:05Z",
+   "post_id": 47118,
+   "source": "fallback-0.5",
+   "type": "binary"
   }
  }
 }
