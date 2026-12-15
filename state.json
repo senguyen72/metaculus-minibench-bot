@@ -557,6 +557,30 @@
    "post_id": 47103,
    "source": "research",
    "type": "binary"
+  },
+  "47355": {
+   "at": "2026-12-15T05:38:04Z",
+   "post_id": 47104,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47356": {
+   "at": "2026-12-15T05:37:46Z",
+   "post_id": 47105,
+   "source": "fallback-0.5",
+   "type": "binary"
+  },
+  "47357": {
+   "at": "2026-12-15T05:37:44Z",
+   "post_id": 47106,
+   "source": "research",
+   "type": "numeric"
+  },
+  "47358": {
+   "at": "2026-12-15T05:37:43Z",
+   "post_id": 47107,
+   "source": "research",
+   "type": "binary"
   }
  }
 }
