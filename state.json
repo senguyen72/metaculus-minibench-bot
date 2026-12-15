@@ -659,6 +659,12 @@
    "post_id": 47120,
    "source": "research",
    "type": "binary"
+  },
+  "47372": {
+   "at": "2026-12-15T23:12:40Z",
+   "post_id": 47121,
+   "source": "fallback-midpoint-wide",
+   "type": "discrete"
   }
  }
 }
