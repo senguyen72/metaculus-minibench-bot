@@ -665,6 +665,18 @@
    "post_id": 47121,
    "source": "fallback-midpoint-wide",
    "type": "discrete"
+  },
+  "47373": {
+   "at": "2026-12-16T01:03:35Z",
+   "post_id": 47122,
+   "source": "research",
+   "type": "binary"
+  },
+  "47374": {
+   "at": "2026-12-16T01:03:34Z",
+   "post_id": 47123,
+   "source": "fallback-0.5",
+   "type": "binary"
   }
  }
 }
