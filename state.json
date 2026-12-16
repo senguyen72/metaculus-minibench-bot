@@ -689,6 +689,12 @@
    "post_id": 47125,
    "source": "research",
    "type": "binary"
+  },
+  "47377": {
+   "at": "2026-12-16T16:34:56Z",
+   "post_id": 47126,
+   "source": "fallback-uniform",
+   "type": "multiple_choice"
   }
  }
 }
